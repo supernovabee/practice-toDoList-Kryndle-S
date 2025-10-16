@@ -1,0 +1,22 @@
+
+#header {
+    color: #004bbd;
+    text-align: center;
+    
+}
+
+ul {
+    list-style-type: "🤯";
+    list-style-position: inside;
+    text-align: center;
+}
+
+li {
+    text-align: left; 
+}
+
+#root {
+    max-width: 1000px;
+    max-height: 1000px;
+    margin: 0 auto;
+}
